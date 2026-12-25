@@ -1,2 +1,46 @@
 
 /* Your CSS Code here. */
+
+
+body {
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.form-container {
+    border: 1px solid #eeeeee;
+    padding: 30px 10px;
+    margin: 15px 0;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.form-label {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.form-control,
+.form-select {
+    border-radius: 3px;
+    font-size: 13px;
+}
+
+.form-check-label {
+    font-size: 13px;
+}
+
+.invalid-feedback {
+    font-size: 11px;
+}
+
+.btn-primary {
+    font-size: 13px;
+    padding: 7px 12px;
+}
